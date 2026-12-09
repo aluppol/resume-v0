@@ -120,7 +120,7 @@ gulp.task('img', gulp.series( function() {
 
 
 gulp.task('docs', gulp.series( function() {
-    return gulp.src(['src/docs/**/*.*'])
+    return gulp.src(['src/docs/**/*.*'], { encoding: false })
         .pipe(gulp.dest('dist/docs'))
         .pipe(browserSync.stream());
 }));
